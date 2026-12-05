@@ -2,7 +2,7 @@
 layout: post
 title: "Fisioterapia Domiciliare: Un Approccio Innovativo"
 date: 2026-02-17 10:00:00
-image: "images/fisioterapia-domiciliare.jpg"
+image: "images/fisiohome.jpg"
 ---
 
 Se stai leggendo questo articolo ti accolgo con grandissimo entusiasmo: **benvenuto nella sezione blog del mio sito!**
@@ -16,7 +16,7 @@ E se il problema ti portava a non uscire di casa, allora piano piano arriveremo 
 
 Questo approccio è in linea con un metodo basato sulle evidenze, che considera la persona nella sua globalità e nel suo contesto di vita. Non sono solo parole tirate in aria per far sentire qualcuno accolto: potrete scoprire cosa significa **realmente** tornare a essere funzionali superando il dolore, la paura, la debolezza e le difficoltà, e tornando a vivere a pieno la vita.
 
-![Fisioterapia Domiciliare]({{ site.baseurl }}/images/fisioterapia-domiciliare.jpg)
+![Fisioterapia Domiciliare]({{ site.baseurl }}/images/fisiohome.jpg)
 
 ---
 
