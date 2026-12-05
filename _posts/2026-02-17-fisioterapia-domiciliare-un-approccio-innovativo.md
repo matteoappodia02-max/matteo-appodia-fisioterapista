@@ -7,7 +7,7 @@ image: "images/fisiohome.jpg"
 
 Se stai leggendo questo articolo ti accolgo con grandissimo entusiasmo: **benvenuto nella sezione blog del mio sito!**
 
-Forse non mi conosci ancora, per cui mi presento: sono **Matteo Appodia**, fisioterapista, e ho fondato questa attività di fisioterapia domiciliare (**FisioHome**), che ha come obiettivo quello di portare il più aggiornato trattamento fisioterapico basato sulle evidenze scientifiche e sul movimento attivo direttamente a casa tua.
+Forse non mi conosci ancora, per cui mi presento: sono **Matteo Appodia**, fisioterapista, e ho fondato questa attività di fisioterapia domiciliare, **FisioHome**, con un obiettivo: portare il più aggiornato trattamento fisioterapico basato sulle evidenze scientifiche e sul movimento attivo direttamente a casa tua.
 
 La fisioterapia domiciliare è un approccio terapeutico che si svolge nell’ambiente familiare del paziente, ma al contrario di quello che pensa la maggior parte delle persone **non è solo per chi non riesce ad alzarsi dal letto o ha patologie gravi!** Vero, questa modalità elimina la necessità di spostamenti, ma non significa che non sia possibile lavorare su qualsiasi persona: che abbia dolore cronico, dolore articolare, problematiche neurologiche o abbia perso l’autonomia a causa di interventi o invecchiamento.
 
