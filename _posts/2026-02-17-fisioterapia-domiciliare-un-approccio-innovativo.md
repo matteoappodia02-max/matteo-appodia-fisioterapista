@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Fisioterapia Domiciliare: Un Approccio Innovativo"
+title: "FISIOHOME: un approccio innovativo"
 date: 2026-02-17 10:00:00
 image: "images/fisiohome.jpg"
 ---
