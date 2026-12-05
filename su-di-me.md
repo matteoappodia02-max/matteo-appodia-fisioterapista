@@ -66,8 +66,8 @@ permalink: /su-di-me/
         <div class="about-grid" style="align-items: center;">
             <div class="about-image">
                 <!-- SEGNAPOSTO FOTO FUTURA -->
-                <div style="background: #f1f5f9; width: 100%; height: 100%; min-height: 320px; border-radius: 12px; border: 2px dashed #cbd5e1; display: flex; align-items: center; justify-content: center; color: #64748b; font-size: 0.95rem; text-align: center; padding: 20px;">
-                    <em>[Spazio riservato alla tua foto durante una seduta a domicilio]</em>
+                 <div class="about-image">
+                <img src="{{ site.baseurl }}/images/trattamento.jpg" alt="Valutazione a domicilio" class="service-hero-img" style="border-radius: 12px; object-fit: cover; width: 100%; height: 100%; min-height: 300px; box-shadow: 0 10px 25px rgba(0,0,0,0.1);">
                 </div>
             </div>
             <div class="about-text">
