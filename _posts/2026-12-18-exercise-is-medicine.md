@@ -67,7 +67,7 @@ Perciò, se l'obiettivo è ridurre il dolore, non dobbiamo pensare che esista ne
 
 Però l’esercizio resta straordinario in molti altri aspetti: **aumento e mantenimento della forza, espressione di potenza e aumento o mantenimento della resistenza**.
 
-Vi ricorderete che già ne parlavo nell’articolo **[Bravi a cadere: Prevenzione, Forza e Autonomia nell'Anziano]({{ site.baseurl }}{% post_url 2026-10-27-bravi-a-cadere.md %})**, spiegando proprio come le cosiddette ginnastiche dolci e posturali, seppur piacevoli e rilassanti, e anche utili per certi versi, poi non portino necessariamente a effettivi miglioramenti del corpo e delle capacità della persona. Per poi concludere che non sono sbagliate di per sé, ma risultano sbagliate quando veicolano un messaggio e un’aspettativa non raggiungibili.
+Vi ricorderete che già ne parlavo nell’articolo **[Bravi a cadere: Prevenzione, Forza e Autonomia nell'Anziano](https://matteoappodia02-max.github.io/matteo-appodia-fisioterapista/2026/10/27/bravi-a-cadere.html)**, spiegando proprio come le cosiddette ginnastiche dolci e posturali, seppur piacevoli e rilassanti, e anche utili per certi versi, poi non portino necessariamente a effettivi miglioramenti del corpo e delle capacità della persona. Per poi concludere che non sono sbagliate di per sé, ma risultano sbagliate quando veicolano un messaggio e un’aspettativa non raggiungibili.
 
 L’esercizio risulta avere dei risultati molto interessanti in termini di forza, massa muscolare, capacità cardiorespiratoria, aumento della massa magra e, in generale, miglioramento della qualità della vita. L’esercizio migliora gli esiti prima, durante e successivamente ai trattamenti.
 
