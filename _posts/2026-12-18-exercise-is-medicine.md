@@ -67,7 +67,7 @@ Perciò, se l'obiettivo è ridurre il dolore, non dobbiamo pensare che esista ne
 
 Però l’esercizio resta straordinario in molti altri aspetti: **aumento e mantenimento della forza, espressione di potenza e aumento o mantenimento della resistenza**.
 
-Vi ricorderete che già ne parlavo nell’articolo **Bravi a cadere: Prevenzione, Forza e Autonomia nell'Anziano**, spiegando proprio come le cosiddette ginnastiche dolci e posturali, seppur piacevoli e rilassanti, e anche utili per certi versi, poi non portino necessariamente a effettivi miglioramenti del corpo e delle capacità della persona. Per poi concludere che non sono sbagliate di per sé, ma risultano sbagliate quando veicolano un messaggio e un’aspettativa non raggiungibili.
+Vi ricorderete che già ne parlavo nell’articolo **[Bravi a cadere: Prevenzione, Forza e Autonomia nell'Anziano]({{ site.baseurl }}/2026/10/27/bravi-a-cadere/)**, spiegando proprio come le cosiddette ginnastiche dolci e posturali, seppur piacevoli e rilassanti, e anche utili per certi versi, poi non portino necessariamente a effettivi miglioramenti del corpo e delle capacità della persona. Per poi concludere che non sono sbagliate di per sé, ma risultano sbagliate quando veicolano un messaggio e un’aspettativa non raggiungibili.
 
 L’esercizio risulta avere dei risultati molto interessanti in termini di forza, massa muscolare, capacità cardiorespiratoria, aumento della massa magra e, in generale, miglioramento della qualità della vita. L’esercizio migliora gli esiti prima, durante e successivamente ai trattamenti.
 
@@ -137,9 +137,8 @@ Il mio invito è semplicemente questo: informatevi, fate domande, cercate di cap
 
 ---
 
-<div style="background-color: #f8fafc; padding: 25px; border-radius: 10px; border-left: 4px solid var(--accent); margin-top: 40px;">
-    <h3 style="margin-top: 0; color: var(--primary);">Vuoi costruire un percorso di esercizio su misura per te?</h3>
-    <p style="margin-bottom: 15px;">Se vuoi migliorare forza, autonomia o gestire un dolore persistente direttamente a casa tua a <strong>Foligno e dintorni</strong>, possiamo definire insieme il programma più adatto ai tuoi obiettivi.</p>
-    <a href="{{ site.baseurl }}/contatti/" class="btn btn-primary" style="display: inline-block; text-decoration: none;">Contattami per una valutazione</a>
+<div style="background-color: #f8fafc; padding: 25px; border-radius: 10px; border-left: 4px solid var(--accent, #0ea5e9); margin-top: 40px;">
+    <h3 style="margin-top: 0; color: #0f172a;">Vuoi costruire un percorso di esercizio su misura per te?</h3>
+    <p style="margin-bottom: 15px; color: #1e293b; line-height: 1.6;">Se vuoi migliorare forza, autonomia o gestire un dolore persistente direttamente a casa tua a <strong>Foligno e dintorni</strong>, possiamo definire insieme il programma più adatto ai tuoi obiettivi.</p>
+    <a href="{{ site.baseurl }}/contatti/" class="btn btn-primary" style="display: inline-block; text-decoration: none; color: #ffffff !important; font-weight: 700;">Contattami per una valutazione</a>
 </div>
-```[cite: 6]
